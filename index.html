@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b46">
+<title>TalentBridge Africa | Unlocking Displaced Talent</title>
+<style>
+:root{--navy:#102b46;--blue:#1769aa;--teal:#12a895;--gold:#f4b942;--ink:#18283a;--muted:#637488;--bg:#f3f7fb;--line:#e2eaf1;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial;color:var(--ink);background:var(--bg)}
+header{background:linear-gradient(120deg,#102b46,#174f73 65%,#087d79);color:white;padding:20px max(5vw,22px) 58px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1180px;margin:auto}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.2px}.mark{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--gold),#fff0c7);color:var(--navy);display:grid;place-items:center;font-weight:900;font-size:20px}
+nav a{color:#e4f2fa;text-decoration:none;font-size:13px;margin-left:18px}
+.hero{max-width:1180px;margin:54px auto 0;display:grid;grid-template-columns:1.35fr .65fr;gap:34px;align-items:center}
+.eyebrow{color:#8de2d5;font-size:12px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}
+h1{font-size:clamp(36px,5vw,60px);line-height:1.04;margin:14px 0 18px;letter-spacing:-1.8px}
+.hero p{color:#d6e7f1;font-size:17px;line-height:1.7;max-width:680px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+button,.btn{border:0;border-radius:10px;padding:12px 17px;font-weight:750;cursor:pointer;font-size:14px}
+.primary{background:var(--gold);color:#172b3e}.secondary{background:#ffffff18;color:white;border:1px solid #ffffff55}
+.hero-card{background:#ffffff12;border:1px solid #ffffff2c;border-radius:20px;padding:23px;backdrop-filter:blur(8px)}
+.hero-card .big{font-size:40px;font-weight:850}.hero-card p{font-size:13px;margin:5px 0;color:#d5e7f0}
+main{max-width:1180px;margin:-25px auto 60px;padding:0 22px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat,.panel,.track,.opportunity{background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 6px 24px #16334d08}
+.stat{padding:18px}.stat strong{font-size:27px;display:block;color:var(--navy)}.stat span{font-size:12px;color:var(--muted)}
+.section{margin-top:38px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:16px}
+h2{font-size:24px;margin:0;color:var(--navy)}.sub{color:var(--muted);font-size:14px;margin:7px 0 0;line-height:1.5}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.track{padding:21px}.track .icon{font-size:25px}.track h3{margin:12px 0 8px;color:var(--navy)}.track p{font-size:13px;color:var(--muted);line-height:1.6;margin:0 0 14px}
+.tag{display:inline-block;background:#e9f6f4;color:#087d70;border-radius:20px;padding:5px 9px;font-size:11px;font-weight:800}
+.workspace{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.panel{padding:22px}.panel h3{margin:0 0 7px;color:var(--navy)}label{display:block;font-size:12px;font-weight:750;margin:13px 0 6px;color:#40546a}
+input,select,textarea{width:100%;border:1px solid #d8e2eb;border-radius:9px;padding:11px 12px;font:inherit;font-size:13px;background:#fff;color:var(--ink)}
+textarea{min-height:76px;resize:vertical}.wide{width:100%;margin-top:14px;background:var(--blue);color:white}
+.result{display:none;background:#edf8f5;border:1px solid #ccece3;padding:14px;border-radius:10px;margin-top:14px;font-size:13px;line-height:1.6}
+.opps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.opportunity{padding:18px}.opportunity h3{font-size:15px;margin:9px 0 5px}.opportunity p{font-size:12px;color:var(--muted);line-height:1.5}.opportunity button{background:#eaf2fa;color:var(--blue);padding:9px 12px;font-size:12px}
+.impact{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.sdg{background:white;border:1px solid var(--line);border-radius:13px;padding:15px;text-align:center}.sdg strong{display:block;font-size:23px;color:var(--teal)}.sdg span{font-size:11px;color:var(--muted)}
+.callout{background:var(--navy);color:white;border-radius:18px;padding:25px;display:flex;align-items:center;justify-content:space-between;gap:20px}.callout p{color:#d3e2ec;font-size:13px;line-height:1.5;margin:7px 0 0}
+footer{text-align:center;color:#718196;font-size:12px;padding:24px;border-top:1px solid var(--line)}
+.notice{font-size:11px;color:#6b7b8d;line-height:1.5;margin-top:12px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;margin-top:38px}.stats{grid-template-columns:repeat(2,1fr)}.grid3,.opps{grid-template-columns:1fr}.workspace{grid-template-columns:1fr}.impact{grid-template-columns:repeat(2,1fr)}nav .links{display:none}.callout{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+<nav><div class="brand"><div class="mark">T</div><div>TALENTBRIDGE <span style="color:#8de2d5">AFRICA</span></div></div><div class="links"><a href="#pathways">Pathways</a><a href="#workspace">Skills profile</a><a href="#opportunities">Opportunities</a><a href="#impact">Impact</a></div></nav>
+<div class="hero">
+ <div><div class="eyebrow">A practical pathway from skills to opportunity</div><h1>Talent has no borders.<br>Opportunity should not either.</h1>
+ <p>TalentBridge Africa helps displaced and refugee professionals demonstrate what they can do, prepare for work, and connect with mentors and opportunity partners.</p>
+ <div class="actions"><button class="primary" onclick="document.querySelector('#workspace').scrollIntoView({behavior:'smooth'})">Build a skills profile →</button><button class="secondary" onclick="document.querySelector('#pathways').scrollIntoView({behavior:'smooth'})">Explore the pathways</button></div></div>
+ <div class="hero-card"><div class="eyebrow">The challenge we address</div><div class="big">Brain waste →</div><p>Skills overlooked because of missing documents, access barriers or lack of local networks.</p><hr style="border:0;border-top:1px solid #ffffff33;margin:18px 0"><div style="font-size:14px;font-weight:750">Our promise</div><p>Make skills visible. Make pathways clearer. Make connections possible.</p></div>
+</div></header>
+<main>
+<div class="stats">
+ <div class="stat"><strong id="profiles">128</strong><span>Demo talent profiles</span></div><div class="stat"><strong>3</strong><span>Integrated support pathways</span></div><div class="stat"><strong id="matches">42</strong><span>Sample opportunity matches</span></div><div class="stat"><strong>5</strong><span>SDGs supported</span></div>
+</div>
+<section class="section" id="pathways"><div class="section-head"><div><h2>Three pathways. One connected journey.</h2><p class="sub">A simple, repeatable model to help skilled refugees move towards decent work.</p></div></div>
+<div class="grid3">
+ <article class="track"><div class="icon">🎓</div><span class="tag">PATHWAY 01</span><h3>Skills & credential validation</h3><p>Build a skills portfolio, document practical experience, request references and identify relevant assessment or bridging options.</p><b style="font-size:12px;color:#1769aa">SDGs 4 & 8</b></article>
+ <article class="track"><div class="icon">🧭</div><span class="tag">PATHWAY 02</span><h3>Work-readiness & access</h3><p>Use guided checklists to understand work-authorization questions, employer onboarding and payment-readiness steps.</p><b style="font-size:12px;color:#1769aa">SDGs 8, 10 & 16</b></article>
+ <article class="track"><div class="icon">🤝</div><span class="tag">PATHWAY 03</span><h3>Experience & professional networks</h3><p>Discover mentorship, portfolio projects, structured placements and skills-based introductions to opportunity partners.</p><b style="font-size:12px;color:#1769aa">SDGs 8, 10 & 17</b></article>
+</div></section>
+<section class="section workspace" id="workspace">
+ <div class="panel"><h3>Build your skills profile</h3><p class="sub">Try the prototype with sample information. This demo does not save or transmit your data.</p>
+ <label for="name">Display name</label><input id="name" placeholder="e.g. Amina K.">
+ <label for="skill">Main professional skill</label><input id="skill" placeholder="e.g. ICT support, teaching, accounting">
+ <label for="experience">Experience level</label><select id="experience"><option>Emerging professional</option><option>1–3 years</option><option>4–7 years</option><option>8+ years</option></select>
+ <label for="proof">How can you demonstrate this skill?</label><select id="proof"><option>Portfolio or practical project</option><option>Work experience or references</option><option>Certificate or academic record</option><option>Practical assessment needed</option></select>
+ <button class="wide" onclick="makeProfile()">Create demo profile</button><div class="result" id="profileResult" aria-live="polite"></div>
+ </div>
+ <div class="panel"><h3>Your readiness roadmap</h3><p class="sub">A sample checklist. It is guidance, not a legal eligibility decision.</p>
+ <div style="margin-top:18px">
+ <label><input type="checkbox" style="width:auto;margin-right:8px"> List qualifications, training and work experience</label>
+ <label><input type="checkbox" style="width:auto;margin-right:8px"> Prepare a portfolio or practical skills evidence</label>
+ <label><input type="checkbox" style="width:auto;margin-right:8px"> Identify the relevant work-authorization questions</label>
+ <label><input type="checkbox" style="width:auto;margin-right:8px"> Prepare references and a professional CV</label>
+ <label><input type="checkbox" style="width:auto;margin-right:8px"> Connect with a mentor or opportunity partner</label>
+ </div><div class="notice">Work authorization and financial requirements differ by country and individual circumstances. Confirm requirements with qualified local authorities or support organizations.</div>
+ </div>
+</section>
+<section class="section" id="opportunities"><div class="section-head"><div><h2>Explore opportunity pathways</h2><p class="sub">Illustrative opportunities for the prototype — not live vacancies or confirmed placements.</p></div></div>
+<div class="opps">
+ <article class="opportunity"><span class="tag">MENTORSHIP</span><h3>Professional mentor circle</h3><p>Monthly peer learning and career guidance with experienced professionals.</p><button onclick="interest('Professional mentor circle')">I'm interested</button></article>
+ <article class="opportunity"><span class="tag">PORTFOLIO PROJECT</span><h3>Skills-to-project challenge</h3><p>Build a practical project that demonstrates your ability to a potential employer.</p><button onclick="interest('Skills-to-project challenge')">I'm interested</button></article>
+ <article class="opportunity"><span class="tag">EMPLOYER CONNECTION</span><h3>Inclusive talent introduction</h3><p>A structured introduction pathway for employers seeking skills-based talent.</p><button onclick="interest('Inclusive talent introduction')">I'm interested</button></article>
+</div><div class="result" id="interestResult" aria-live="polite"></div></section>
+<section class="section" id="impact"><div class="section-head"><div><h2>Impact aligned with the SDGs</h2><p class="sub">The prototype is designed to track meaningful progress, not just registrations.</p></div></div>
+<div class="impact"><div class="sdg"><strong>4</strong><span>Quality education</span></div><div class="sdg"><strong>8</strong><span>Decent work</span></div><div class="sdg"><strong>10</strong><span>Reduced inequalities</span></div><div class="sdg"><strong>16</strong><span>Strong institutions</span></div><div class="sdg"><strong>17</strong><span>Partnerships</span></div></div>
+</section>
+<section class="section"><div class="callout"><div><h2 style="color:white">Turn overlooked skills into shared progress.</h2><p>TalentBridge Africa — a community-centred model for skills visibility, work readiness and inclusive opportunity.</p></div><button class="primary" onclick="window.print()">Print / save prototype</button></div></section>
+<p class="notice">Prototype notice: All figures and opportunity listings on this page are illustrative demo content. This is not an official recruitment, credential-verification, legal-advice, banking or work-permit service. A production version would require secure data protection, verified partners, safeguarding procedures and country-specific legal review.</p>
+</main>
+<footer>TalentBridge Africa · Unlocking Displaced Talent · Hackathon concept prototype</footer>
+<script>
+function makeProfile(){
+ const n=document.getElementById('name').value.trim()||'Your demo profile';
+ const s=document.getElementById('skill').value.trim()||'Your selected skill';
+ const e=document.getElementById('experience').value;
+ const p=document.getElementById('proof').value;
+ const box=document.getElementById('profileResult');
+ box.style.display='block';
+ box.innerHTML='<b>Profile preview created for '+escapeHTML(n)+'.</b><br>Skill: '+escapeHTML(s)+'<br>Experience: '+escapeHTML(e)+'<br>Evidence: '+escapeHTML(p)+'<br><br><b>Suggested next step:</b> add one practical example or reference that demonstrates this skill.';
+ document.getElementById('profiles').textContent='129';
+}
+function interest(item){
+ const box=document.getElementById('interestResult');box.style.display='block';
+ box.textContent='Demo interest recorded for: '+item+'. In a production platform, this action would connect you to a verified partner after consent and safeguarding checks. No information has been sent.';
+ document.getElementById('matches').textContent='43';
+}
+function escapeHTML(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+</script>
+</body></html>
